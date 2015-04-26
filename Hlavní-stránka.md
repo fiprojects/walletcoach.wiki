@@ -13,5 +13,3 @@ Tento projekt (s kódovým označením **WalletCoach**) si klade cíl vytvořit 
 * Lofaj Martin - příprava dat pro výstupní sestavy
 
 (Vývojáři se nemusí podílet pouze výhradně na uvedených úkolech.)
-
-## Informace pro vývojáře
