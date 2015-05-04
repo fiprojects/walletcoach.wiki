@@ -1,0 +1,1 @@
+* [Návrh struktury aplikace](http://fikipedia.michael-le.net/walletcoach:navrh_struktury_aplikace)
