@@ -8,8 +8,7 @@ Tento projekt (s kódovým označením **WalletCoach**) si klade cíl vytvořit 
 
 ## Vývojáři projektu
 * Adamik Samuel - výstupní sestavy
-* Gašparík Maroš - back-end aplikace
-* Le Michael - návrh aplikace a uživatelské rozhraní
-* Lofaj Martin - příprava dat pro výstupní sestavy
-
-(Vývojáři se nemusí podílet pouze výhradně na uvedených úkolech.)
+* Gašparík Maroš - příprava dat pro výstupní sestavy, uživatelské rozhraní
+* Le Michael - návrh aplikace, back-end aplikace
+* Lofaj Martin - back-end aplikace
+(Vývojáři se nemusí podílet pouze výhradně na uvedených úkolech. Detailní přiřazení úkolů je v Issue Trackeru a wiki stránce Úkoly.)
