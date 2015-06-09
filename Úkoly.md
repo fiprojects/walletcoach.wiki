@@ -9,3 +9,4 @@ Detailní přiřazení k úkolům viz Issue Tracker, podrobnosti k úkolům na f
       * Revize předchozího úkolu
       * XML schéma
       * Návrh grafické podoby sestav
+* [Příprava dílčích podčástí](http://fikipedia.michael-le.net/walletcoach:priprava_podcasti)
