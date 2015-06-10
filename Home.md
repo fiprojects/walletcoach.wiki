@@ -12,4 +12,8 @@ Tento projekt (s kódovým označením **WalletCoach**) si klade cíl vytvořit 
 * Le Michael - návrh aplikace, back-end aplikace
 * Lofaj Martin - back-end aplikace
 
-(Vývojáři se nemusí podílet pouze výhradně na uvedených úkolech. Detailní přiřazení úkolů je v Issue Trackeru a wiki stránce Úkoly.)
+Část systému uvedená u vývojáře indikuje tu část, za kterou je daný vývojář **organizačně** zodpovědný. Vývojáři se tedy nemusí podílet výhradně na přidělených částech.
+
+## Rozdělení práce
+Práce na systému byly rozděleny do malých celků, které lze dělat zcela nezávisle na sobě. Tyto celky jsou pak po kontrole spojeny dohromady při "velké syntéze".
+Ke každé práci se vývojář přihlašuje pomocí Issue Trackeru. Detailní přiřazení úkolů je tedy možné nalézt tam. Podrobnější zadání úkolů je k dispozici na Wiki projektu.
